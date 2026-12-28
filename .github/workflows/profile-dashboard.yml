@@ -1,0 +1,52 @@
+name: Refresh profile dashboard
+
+on:
+  # GitHub scheduled workflows run from the default branch.
+  schedule:
+    - cron: "23 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-dashboard-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate contribution streak SVG
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=bhanu2314578-tech&theme=dark&hide_border=true&background=10070C&border=701A3D&ring=C77B9B&fire=C77B9B&currStreakLabel=E5B5C7&sideLabels=E5B5C7&dates=B99AA7&short_numbers=true
+          path: generated/streak.svg
+
+      - name: Generate profile SVG assets
+        env:
+          GITHUB_USERNAME: bhanu2314578-tech
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_profile_assets.py
+
+      - name: Commit changed generated assets
+        shell: bash
+        run: |
+          if git diff --quiet -- generated/; then
+            echo "No generated profile assets changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add generated/profile-dashboard.svg generated/recent-activity.svg generated/streak.svg
+          git commit -m "chore: refresh dynamic profile assets"
+          git push

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" role="img" aria-labelledby="title desc">
+<title id="title">Recent public GitHub activity</title>
+<desc id="desc">Recent public GitHub events will appear after the Refresh profile dashboard workflow runs.</desc>
+<rect width="1200" height="190" rx="18" fill="#10070C" stroke="#701A3D"/>
+<text x="48" y="48" fill="#E5B5C7" font-size="12" letter-spacing="3">ACTIVITY STREAM / PUBLIC EVENTS</text>
+<text x="48" y="88" fill="#F8F0F3" font-size="22" font-weight="700">Recent activity will appear here.</text>
+<text x="48" y="124" fill="#B99AA7" font-size="14">Run “Refresh profile dashboard” from the Actions tab to load the latest public events.</text>
+</svg>
