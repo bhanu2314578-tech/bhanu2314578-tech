@@ -1,0 +1,50 @@
+name: Generate contribution snake
+
+on:
+  schedule:
+    - cron: "41 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Generate light and dark contribution snakes
+        uses: Platane/snk/svg-only@a69d1dbca7a94c2ef0edf10dcd9e19982d74dd39 # v3.3.0
+        with:
+          github_user_name: bhanu2314578-tech
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=%23701A3D&color_dots=%23F8F0F3,%23E5B5C7,%23C77B9B,%23701A3D,%23451126
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23E5B5C7&color_dots=%2310070C,%23190B12,%23451126,%23701A3D,%23C77B9B
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Copy generated SVGs to README assets
+        shell: bash
+        run: |
+          cp dist/github-contribution-grid-snake.svg generated/github-contribution-grid-snake.svg
+          cp dist/github-contribution-grid-snake-dark.svg generated/github-contribution-grid-snake-dark.svg
+
+      - name: Commit changed snake assets only
+        shell: bash
+        run: |
+          git add -- generated/github-contribution-grid-snake.svg generated/github-contribution-grid-snake-dark.svg
+          if git diff --cached --quiet; then
+            echo "No contribution snake assets changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh contribution snake"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

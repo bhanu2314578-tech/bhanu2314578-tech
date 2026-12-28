@@ -1,0 +1,34 @@
+{
+  "projects": [
+    {
+      "repository": "bhanu2314578-tech/BhanuTron",
+      "label": "BhanuTron",
+      "summary": "Next.js frontend and a separate FastAPI backend with Supabase integration.",
+      "technologies": ["Next.js", "TypeScript", "FastAPI", "Supabase", "Groq"]
+    },
+    {
+      "repository": "bhanu2314578-tech/Ai-Roadmap-Generator",
+      "label": "AI Roadmap Generator",
+      "summary": "AI-generated learning paths with curated resources from education platforms.",
+      "technologies": ["React", "Vite", "Tailwind CSS", "Flask", "Groq"]
+    },
+    {
+      "repository": "bhanu2314578-tech/crypto-volatility-prediction",
+      "label": "Cryptocurrency Volatility Prediction",
+      "summary": "Machine-learning workflow for volatility prediction from historical market data.",
+      "technologies": ["Python", "Pandas", "NumPy", "Scikit-learn", "Streamlit"]
+    },
+    {
+      "repository": "bhanu2314578-tech/Redundancy-detection-using-NLP",
+      "label": "Redundancy Detection using NLP",
+      "summary": "Flask tool for finding semantically similar requirements in SRS documents.",
+      "technologies": ["Python", "Flask", "Scikit-learn", "NLP"]
+    },
+    {
+      "repository": "bhanu2314578-tech/Agrotech-Platform-",
+      "label": "Agrotech Platform",
+      "summary": "Agricultural platform for crop recommendations, land leasing and produce sales.",
+      "technologies": ["Python", "Flask", "MongoDB", "Scikit-learn", "Pandas"]
+    }
+  ]
+}

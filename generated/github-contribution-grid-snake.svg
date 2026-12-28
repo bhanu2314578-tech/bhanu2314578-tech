@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 172" role="img" aria-labelledby="snake-title snake-desc">
+  <title id="snake-title">Contribution snake awaits its first workflow run</title>
+  <desc id="snake-desc">A static setup graphic, not contribution data. GitHub Actions replaces it with the real contribution snake animation.</desc>
+  <rect width="1200" height="172" rx="16" fill="#F8F0F3" stroke="#701A3D" stroke-opacity=".5"/>
+  <path d="M36 44H1164M36 128H1164" stroke="#E5B5C7" stroke-width="1"/>
+  <path d="M78 88C148 31 200 142 267 86S388 39 455 91S577 139 646 82S766 37 833 87S954 142 1024 82S1103 55 1125 77" fill="none" stroke="#701A3D" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 12"/>
+  <circle cx="78" cy="88" r="6" fill="#451126"/>
+  <circle cx="455" cy="91" r="6" fill="#701A3D"/>
+  <circle cx="833" cy="87" r="6" fill="#C77B9B"/>
+  <circle cx="1125" cy="77" r="6" fill="#451126"/>
+  <text x="600" y="71" text-anchor="middle" fill="#451126" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="3">CONTRIBUTION SNAKE</text>
+  <text x="600" y="113" text-anchor="middle" fill="#701A3D" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2">STATIC SETUP CARD · RUN THE SNAKE WORKFLOW FOR LIVE ANIMATION</text>
+</svg>

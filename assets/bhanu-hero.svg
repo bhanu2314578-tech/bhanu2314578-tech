@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-labelledby="hero-title hero-description">
+  <title id="hero-title">Bhanu Pratap Singh — AI/ML Engineer</title>
+  <desc id="hero-description">A midnight and burgundy technical portrait banner with an animated orbit and luminous path.</desc>
+  <defs>
+    <linearGradient id="bh-hero-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10070C"/>
+      <stop offset="0.58" stop-color="#190B12"/>
+      <stop offset="1" stop-color="#451126"/>
+    </linearGradient>
+    <linearGradient id="bh-hero-wash" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#10070C" stop-opacity="0.08"/>
+      <stop offset="0.66" stop-color="#451126" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#C77B9B" stop-opacity="0.7"/>
+      <animate attributeName="x2" values="0.65;1;0.65" dur="14s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="bh-hero-type" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F8F0F3"/>
+      <stop offset="0.68" stop-color="#E5B5C7"/>
+      <stop offset="1" stop-color="#C77B9B">
+        <animate attributeName="stop-color" values="#C77B9B;#F8F0F3;#C77B9B" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="bh-hero-trace" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#701A3D" stop-opacity="0"/>
+      <stop offset="0.47" stop-color="#C77B9B"/>
+      <stop offset="1" stop-color="#E5B5C7" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="bh-hero-mask" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="white"/>
+      <stop offset="0.64" stop-color="white"/>
+      <stop offset="1" stop-color="#777"/>
+    </linearGradient>
+    <pattern id="bh-hero-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#E5B5C7" stroke-opacity="0.08" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#E5B5C7" fill-opacity="0.17"/>
+    </pattern>
+    <mask id="bh-hero-grid-mask">
+      <rect width="1200" height="440" fill="url(#bh-hero-mask)"/>
+    </mask>
+    <filter id="bh-hero-glow" x="-60%" y="-250%" width="220%" height="600%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <path id="bh-hero-orbit-path" d="M850 232a112 112 0 1 1 224 0a112 112 0 1 1-224 0"/>
+  </defs>
+
+  <rect width="1200" height="440" rx="8" fill="url(#bh-hero-bg)"/>
+  <rect width="1200" height="440" rx="8" fill="url(#bh-hero-wash)"/>
+  <rect width="1200" height="440" rx="8" fill="url(#bh-hero-grid)" mask="url(#bh-hero-grid-mask)"/>
+
+  <path d="M0 365H1200" stroke="#E5B5C7" stroke-opacity="0.14"/>
+  <path d="M0 366H1200" stroke="#701A3D" stroke-opacity="0.22" stroke-width="2"/>
+  <path d="M44 366H605" stroke="url(#bh-hero-trace)" stroke-width="2" filter="url(#bh-hero-glow)"/>
+
+  <g fill="none" stroke="#E5B5C7">
+    <circle cx="962" cy="232" r="154" stroke-opacity="0.1"/>
+    <circle cx="962" cy="232" r="112" stroke-opacity="0.3" stroke-dasharray="2 8"/>
+    <ellipse cx="962" cy="232" rx="194" ry="76" transform="rotate(-34 962 232)" stroke-opacity="0.15"/>
+    <ellipse cx="962" cy="232" rx="194" ry="76" transform="rotate(39 962 232)" stroke-opacity="0.12"/>
+  </g>
+  <path d="M756 294C817 213 855 305 920 220S1032 169 1110 115" fill="none" stroke="#C77B9B" stroke-opacity="0.65" stroke-width="1.5" stroke-dasharray="3 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-44" dur="6s" repeatCount="indefinite"/>
+  </path>
+  <circle r="4" fill="#F8F0F3" filter="url(#bh-hero-glow)">
+    <animateMotion dur="12s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#bh-hero-orbit-path"/>
+    </animateMotion>
+  </circle>
+  <circle cx="850" cy="232" r="3" fill="#E5B5C7"/>
+
+  <text x="78" y="106" fill="#C77B9B" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="4">ENGINEERING / INTELLIGENCE / CRAFT</text>
+  <text x="75" y="203" fill="url(#bh-hero-type)" font-family="Georgia, 'Times New Roman', serif" font-size="62" letter-spacing="-1.5">Bhanu Pratap Singh</text>
+  <path d="M80 229H477" stroke="#701A3D" stroke-width="5" stroke-linecap="round" filter="url(#bh-hero-glow)"/>
+  <path d="M80 229H477" stroke="#E5B5C7" stroke-opacity="0.82" stroke-width="1.2" stroke-linecap="round"/>
+  <text x="80" y="277" fill="#F8F0F3" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="2">AI/ML ENGINEER</text>
+  <circle cx="262" cy="271" r="2" fill="#C77B9B"/>
+  <text x="282" y="277" fill="#F8F0F3" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="2">FULL-STACK DEVELOPER</text>
+  <circle cx="80" cy="316" r="2.5" fill="#C77B9B"/>
+  <text x="94" y="321" fill="#E5B5C7" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3">CREATIVE TECHNOLOGIST</text>
+  <text x="1110" y="411" text-anchor="end" fill="#E5B5C7" fill-opacity="0.48" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="3">PROFILE / 001</text>
+</svg>

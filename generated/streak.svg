@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" role="img" aria-labelledby="title desc">
-<title id="title">GitHub contribution streak statistics</title>
-<desc id="desc">The streak card will be generated when the Refresh profile dashboard workflow runs.</desc>
-<rect x="1" y="1" width="493" height="193" rx="8" fill="#10070C" stroke="#701A3D"/>
-<text x="24" y="46" fill="#E5B5C7" font-family="Arial, sans-serif" font-size="12" letter-spacing="2">CONTRIBUTION STREAK</text>
-<text x="24" y="88" fill="#F8F0F3" font-family="Arial, sans-serif" font-size="19" font-weight="700">Streak data initializes on first workflow run.</text>
-<text x="24" y="119" fill="#B99AA7" font-family="Arial, sans-serif" font-size="12">Current streak · Longest streak · Total contributions</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 225" role="img" aria-labelledby="streak-title streak-desc">
+<title id="streak-title">GitHub contribution-calendar statistics</title>
+<desc id="streak-desc">Total contributions and contribution streaks from GitHub GraphQL when optional authenticated data is available.</desc>
+<rect width="1200" height="225" rx="18" fill="#10070C" stroke="#701A3D" stroke-opacity=".8"/>
+<text x="45" y="41" fill="#E5B5C7" font-size="11" letter-spacing="3">CONTRIBUTION CALENDAR / GRAPHQL</text>
+<text x="45" y="76" fill="#F8F0F3" font-size="22" font-weight="700">Contribution statistics</text>
+<text x="1150" y="41" text-anchor="end" fill="#B99AA7" font-size="10">UPDATED 2026-12-28 20:30 UTC</text>
+<text x="45" y="144" fill="#F8F0F3" font-size="17">Contribution metrics are not available.</text><text x="45" y="176" fill="#B99AA7" font-size="12">Set optional PROFILE_GH_TOKEN with read:user access to enable GraphQL data.</text>
+<text x="1150" y="211" text-anchor="end" fill="#B99AA7" font-size="9">AS REPORTED BY GITHUB'S CONTRIBUTION CALENDAR</text>
 </svg>

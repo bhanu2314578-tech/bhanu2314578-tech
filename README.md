@@ -10,89 +10,63 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/bhanu2314578-tech"><img src="https://img.shields.io/badge/GitHub-bhanu2314578--tech-701A3D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"></a>
-  <a href="https://www.linkedin.com/in/bhanu-pratap-singh-b57307224/"><img src="https://img.shields.io/badge/LinkedIn-Connect-C77B9B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
+  <a href="https://github.com/bhanu2314578-tech">GitHub profile</a> ·
+  <a href="https://www.linkedin.com/in/bhanu-pratap-singh-b57307224/">LinkedIn</a>
 </p>
 
-## Developer dashboard
+## GitHub analytics
 
 <p align="center">
-  <img src="./generated/profile-dashboard.svg" alt="Automatically refreshed GitHub repositories, stars, followers, forks and language distribution" width="100%">
+  <img src="./generated/profile-dashboard.svg" alt="Live snapshot of public GitHub repositories, stars, followers and forks" width="100%">
 </p>
 
 <p align="center">
-  <img src="./generated/recent-activity.svg" alt="Recent public GitHub activity timeline" width="100%">
+  <img src="./generated/language-stats.svg" alt="Programming language proportions based on public repository code bytes" width="100%">
 </p>
 
-<sub>Dashboard assets are generated daily from GitHub's public API. They may lag by up to 24 hours and do not include private contributions.</sub>
+Statistics come from GitHub's public API and refresh daily. Language shares use GitHub-reported byte counts for public, non-fork repositories. Contribution totals and streaks appear only when the optional GraphQL token is available; unavailable values are not estimated.
+
+## Selected projects
+
+<p align="center">
+  <img src="./generated/project-cards.svg" alt="Featured repository metadata, languages, stars, forks and update dates" width="100%">
+</p>
+
+[BhanuTron](https://github.com/bhanu2314578-tech/BhanuTron) ·
+[AI Roadmap Generator](https://github.com/bhanu2314578-tech/Ai-Roadmap-Generator) ·
+[Cryptocurrency Volatility Prediction](https://github.com/bhanu2314578-tech/crypto-volatility-prediction) ·
+[Redundancy Detection using NLP](https://github.com/bhanu2314578-tech/Redundancy-detection-using-NLP) ·
+[Agrotech Platform](https://github.com/bhanu2314578-tech/Agrotech-Platform-)
+
+Cards use current repository descriptions, language/topic data, star/fork counts and `updated_at` values. Where GitHub has no description, the card labels the missing description and uses a concise README summary instead.
 
 ## Contribution activity
 
 <p align="center">
-  <img src="./generated/streak.svg" alt="GitHub contribution total, current streak and longest streak" width="100%">
+  <img src="./generated/streak.svg" alt="GitHub contribution total over 365 days and current and longest streak when authenticated data is available" width="100%">
 </p>
 
 <p align="center">
   <a href="https://github.com/bhanu2314578-tech">
-    <img src="https://ghchart.rshah.org/701A3D/bhanu2314578-tech" alt="GitHub contribution heatmap for bhanu2314578-tech" width="100%">
+    <img src="https://ghchart.rshah.org/701A3D/bhanu2314578-tech" alt="Live public GitHub contribution heatmap for bhanu2314578-tech" width="100%">
   </a>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhanu2314578-tech/bhanu2314578-tech/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bhanu2314578-tech/bhanu2314578-tech/output/github-contribution-grid-snake.svg">
-  <img alt="Animated snake following the GitHub contribution grid" src="https://raw.githubusercontent.com/bhanu2314578-tech/bhanu2314578-tech/output/github-contribution-grid-snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./generated/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./generated/github-contribution-grid-snake.svg">
+  <img src="./generated/github-contribution-grid-snake.svg" alt="Animated snake based on the GitHub contribution grid" width="100%">
 </picture>
 
-## Selected projects
+The contribution chart links to GitHub's native profile graph. The snake starts with a labeled static fallback and becomes animated after its workflow runs.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/bhanu2314578-tech/BhanuTron">BhanuTron</a></h3>
-      A retrieval-augmented AI assistant with a Next.js frontend, FastAPI backend and Supabase data layer.
-      <br><br>
-      <img src="https://img.shields.io/github/stars/bhanu2314578-tech/BhanuTron?style=flat&color=701A3D" alt="BhanuTron stars">
-      <img src="https://img.shields.io/github/last-commit/bhanu2314578-tech/BhanuTron?style=flat&color=C77B9B" alt="BhanuTron last commit">
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/bhanu2314578-tech/Ai-Roadmap-Generator">AI Learning Roadmap Generator</a></h3>
-      Generates personalized learning paths and gathers resources with Groq AI, Flask and React.
-      <br><br>
-      <img src="https://img.shields.io/github/stars/bhanu2314578-tech/Ai-Roadmap-Generator?style=flat&color=701A3D" alt="AI Roadmap Generator stars">
-      <img src="https://img.shields.io/github/last-commit/bhanu2314578-tech/Ai-Roadmap-Generator?style=flat&color=C77B9B" alt="AI Roadmap Generator last commit">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/bhanu2314578-tech/Redundancy-detection-using-NLP">SRS Redundancy Detection</a></h3>
-      Uses MiniLM sentence embeddings and cosine similarity to identify semantically similar software requirements.
-      <br><br>
-      <img src="https://img.shields.io/github/stars/bhanu2314578-tech/Redundancy-detection-using-NLP?style=flat&color=701A3D" alt="SRS project stars">
-      <img src="https://img.shields.io/github/last-commit/bhanu2314578-tech/Redundancy-detection-using-NLP?style=flat&color=C77B9B" alt="SRS project last commit">
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/bhanu2314578-tech/crypto-volatility-prediction">Crypto Volatility Prediction</a></h3>
-      An ML workflow for cryptocurrency volatility prediction using historical OHLC data, feature engineering and a Random Forest model.
-      <br><br>
-      <img src="https://img.shields.io/github/stars/bhanu2314578-tech/crypto-volatility-prediction?style=flat&color=701A3D" alt="Crypto project stars">
-      <img src="https://img.shields.io/github/last-commit/bhanu2314578-tech/crypto-volatility-prediction?style=flat&color=C77B9B" alt="Crypto project last commit">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/bhanu2314578-tech/Agrotech-Platform-">Agrotech Platform</a></h3>
-      An agricultural platform with crop recommendations, land leasing, marketplace workflows and farmer-focused tools.
-      <br><br>
-      <img src="https://img.shields.io/github/stars/bhanu2314578-tech/Agrotech-Platform-?style=flat&color=701A3D" alt="Agrotech stars">
-      <img src="https://img.shields.io/github/last-commit/bhanu2314578-tech/Agrotech-Platform-?style=flat&color=C77B9B" alt="Agrotech last commit">
-    </td>
-    <td width="50%" valign="top">
-      <h3>More experiments</h3>
-      Explore the rest of my <a href="https://github.com/bhanu2314578-tech?tab=repositories">public repositories</a>, including data analysis, ML, NLP and full-stack projects.
-    </td>
-  </tr>
-</table>
+## Recent activity
+
+<p align="center">
+  <img src="./generated/recent-activity.svg" alt="Recent public GitHub events and repository metadata updates" width="100%">
+</p>
+
+Public event entries are distinguished from repository update timestamps; an `updated_at` change does not by itself mean code was contributed.
 
 ## Technology stack
 
@@ -100,13 +74,13 @@
 
 **Frontend** · React · Next.js · HTML · CSS · Tailwind CSS · Vite
 
-**Backend** · FastAPI · Flask · Node.js · Express · REST APIs
+**Backend & APIs** · FastAPI · Flask · Node.js · Express · REST APIs
 
-**AI & Data** · Machine Learning · NLP · BERT · Sentence Transformers · TensorFlow/Keras · Pandas · NumPy · Scikit-learn
+**AI & Data** · Machine Learning · Deep Learning · NLP · LLMs · Generative AI · BERT · Sentence Transformers · TensorFlow/Keras · Pandas · NumPy · Scikit-learn
 
-**Tools** · Git · GitHub Actions · Docker · Supabase · MongoDB · Streamlit
+**Tools** · Git · GitHub Actions · Docker (basic) · Supabase · MongoDB · Streamlit
 
-## Education
+## Education & certification
 
 - **B.Tech in Computer Science** — Ajay Kumar Garg Engineering College, Ghaziabad · **CGPA 8.07/10**
 - **Python for Data Science, AI & Development** — PW Skills, September 2023
@@ -118,7 +92,7 @@
 
 ## Profile automation
 
-The profile dashboard and contribution animation are maintained with GitHub Actions. See [PROFILE_AUTOMATION.md](./PROFILE_AUTOMATION.md) for data sources, schedules, permissions and first-run instructions.
+The dashboard, activity timeline and contribution graphics are refreshed by GitHub Actions. See [PROFILE_AUTOMATION.md](./PROFILE_AUTOMATION.md) for the architecture, optional token setup, workflow controls and troubleshooting.
 
 <p align="center">
   <img src="./assets/bhanu-footer.svg" alt="Thank you for reading" width="100%">

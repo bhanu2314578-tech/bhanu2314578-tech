@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" role="img" aria-labelledby="footer-title footer-description">
+  <title id="footer-title">Thank you for reading</title>
+  <desc id="footer-description">A minimal burgundy closing line with a gently moving light.</desc>
+  <defs>
+    <linearGradient id="bh-footer-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#701A3D" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#C77B9B"/>
+      <stop offset="1" stop-color="#701A3D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bh-footer-glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C77B9B" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#F8F0F3"/>
+      <stop offset="1" stop-color="#C77B9B" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="bh-footer-glow" x="-50%" y="-300%" width="200%" height="700%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <mask id="bh-footer-glint-mask">
+      <rect x="0" y="0" width="1200" height="110" fill="url(#bh-footer-line)"/>
+    </mask>
+  </defs>
+  <path d="M72 40H1128" stroke="url(#bh-footer-line)" stroke-width="1"/>
+  <path d="M72 40H1128" stroke="url(#bh-footer-glint)" stroke-width="2" filter="url(#bh-footer-glow)" mask="url(#bh-footer-glint-mask)" stroke-dasharray="180 876">
+    <animate attributeName="stroke-dashoffset" from="0" to="-1056" dur="9s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="600" cy="40" r="3" fill="#C77B9B"/>
+  <circle cx="600" cy="40" r="10" fill="none" stroke="#C77B9B" stroke-opacity="0.28">
+    <animate attributeName="r" values="7;13;7" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values="0.3;0.08;0.3" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="600" y="79" text-anchor="middle" fill="#C77B9B" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="4">THANK YOU FOR READING</text>
+</svg>
